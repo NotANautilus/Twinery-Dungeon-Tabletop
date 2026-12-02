@@ -15,9 +15,6 @@ Twinery Tabletop Dungeon can be ran in a browser with the included HTML file. Ho
 
 ---
 
-
----
-
 ## Deliverable 4: Presentation or Poster
 
 Choose one (see [PRESENTATION-GUIDE.md](PRESENTATION-GUIDE.md)):
