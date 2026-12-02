@@ -5,15 +5,13 @@
 ---
 
 
-## Deliverable 2: README
+## Twinery Tabletop Dungeon  
 
-**Your repo must contain:**
-- All project files (code, images, exported files, etc.)
-- A `process/` folder with 3–5 screenshots or photos showing work in progress
-- A `README.md` at the root explaining:
-  - What you made and why
-  - Which skills you combined
-  - How to view, run, or experience it
+This project is a small campaign that can either be played solo or with a group. To play alone, the player will choose the original experience, which has a handful of different endings and details supplemented by ASCII art. To play with a group, one person must be the "dungeon master" and open up the board experience. This route will give the user a map to be laid out on the table with 3D printed tiles and a few extra details/notes to help the game run smoother.
+
+The Twinery Dungeon combines both week 5's "Writing as Code" and 3D printing from week 3. 
+
+Twinery Tabletop Dungeon can be ran in a browser with the included HTML file. However, to play with a group it is recommended to have a piece of paper to draw on, or the previously mentioned 3D tiles.
 
 ---
 
