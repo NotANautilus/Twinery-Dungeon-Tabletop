@@ -2,7 +2,7 @@
 
 **Name:** Camdyn Conwell
 **Project title:** Twinery Tabletop Dungeon
-**GitHub repo URL:** ___________________________
+**GitHub repo URL:** https://github.com/NotANautilus/Twinery-Dungeon-Tabletop.git
 **Skills combined:** Writing as Code + 3D Printing
 
 ---
