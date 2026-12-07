@@ -38,7 +38,7 @@ This project means a lot to me in terms of how I can see a lot of my interests c
 ## 5. AI Use
 
 *In 1–3 sentences: Did you use any AI tools while building or documenting this project? If so, how?*
-I did not use AI tools for this project. I was motivated to create this project on my own and believe AI usage would cheapen the creativity my result.
+I did not use AI tools for this project, the poster, or the website creation. I was motivated to create this project on my own and believed AI usage would cheapen the quality of the result.
 
 > **Examples:**
 > - "Used Claude to help debug the p5.js portion of the sketch."
